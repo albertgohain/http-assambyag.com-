@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Assam - The Land of Red River and Blue Hills</title>
+
+<meta name="description" content="Explore Assam - history, culture, tea gardens, Kaziranga National Park, Ahom Kingdom, Assamese traditions and tourism.">
+<meta name="keywords" content="Assam, Assam tourism, Assam history, Kaziranga, Ahom Kingdom, Assamese culture, Northeast India">
+<meta name="author" content="Assam Website">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#0b0b0b;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Animated Background */
+
+body::before{
+    content:"";
+    position:fixed;
+    width:200%;
+    height:200%;
+    background:
+    radial-gradient(circle,#0f9d5833,#000000);
+    z-index:-1;
+    animation:bgmove 15s linear infinite;
+}
+
+@keyframes bgmove{
+    0%{transform:translate(0,0);}
+    50%{transform:translate(-5%,-5%);}
+    100%{transform:translate(0,0);}
+}
+
+/* Header */
+
+header{
+    height:100vh;
+    background:
+    linear-gradient(to bottom,#00000088,#000000dd),
+    url('https://upload.wikimedia.org/wikipedia/commons/0/0e/Kaziranga_National_Park%2C_Assam.jpg');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+    text-align:center;
+}
+
+header h1{
+    font-size:90px;
+    color:#ffd700;
+    text-shadow:0 0 20px orange;
+    animation:zoom 3s infinite alternate;
+}
+
+@keyframes zoom{
+    from{transform:scale(1);}
+    to{transform:scale(1.06);}
+}
+
+header p{
+    font-size:28px;
+    margin-top:15px;
+}
+
+/* Navbar */
+
+nav{
+    background:black;
+    position:sticky;
+    top:0;
+    z-index:999;
+    text-align:center;
+    padding:18px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:18px;
+    font-size:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+/* Sections */
+
+section{
+    padding:80px 10%;
+}
+
+section h2{
+    text-align:center;
+    color:#ffd700;
+    font-size:45px;
+    margin-bottom:40px;
+}
+
+/* Text */
+
+.content{
+    font-size:22px;
+    line-height:1.9;
+    text-align:center;
+}
+
+/* Gallery */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.gallery img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    border-radius:20px;
+    border:4px solid white;
+    transition:0.5s;
+}
+
+.gallery img:hover{
+    transform:scale(1.08);
+    border-color:#ffd700;
+    box-shadow:0 0 30px lime;
+}
+
+/* Cards */
+
+.card{
+    background:#1b1b1b;
+    padding:30px;
+    border-radius:20px;
+    margin:25px 0;
+    border-left:8px solid #0f9d58;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateX(10px);
+    background:#222;
+}
+
+/* Assamese */
+
+.assamese{
+    background:linear-gradient(to right,#0f9d58,#34a853);
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+    font-size:30px;
+    line-height:2;
+    animation:glow 3s infinite alternate;
+}
+
+@keyframes glow{
+    from{box-shadow:0 0 10px #0f9d58;}
+    to{box-shadow:0 0 35px yellow;}
+}
+
+/* Footer */
+
+footer{
+    background:black;
+    text-align:center;
+    padding:30px;
+    font-size:20px;
+}
+
+/* Floating Icons */
+
+.icon{
+    position:fixed;
+    font-size:30px;
+    opacity:0.3;
+    animation:float 12s linear infinite;
+}
+
+.icon:nth-child(1){left:10%; animation-duration:8s;}
+.icon:nth-child(2){left:30%; animation-duration:10s;}
+.icon:nth-child(3){left:60%; animation-duration:12s;}
+.icon:nth-child(4){left:85%; animation-duration:9s;}
+
+@keyframes float{
+    from{
+        top:100%;
+        transform:rotate(0deg);
+    }
+    to{
+        top:-10%;
+        transform:rotate(360deg);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+
+<audio autoplay loop controls
+style="position:fixed; bottom:10px; right:10px; z-index:9999;">
+
+<source src="https://paglasongs.com/files/download/id/6464" type="audio/mp3">
+
+</audio>
+
+<!-- Floating Icons -->
+
+<div class="icon">🌿</div>
+<div class="icon">🦏</div>
+<div class="icon">🍃</div>
+<div class="icon">🌏</div>
+
+<!-- Header -->
+
+<header>
+
+<h1>ASSAM</h1>
+
+<p>
+The Land of Red River and Blue Hills ❤️
+</p>
+
+</header>
+
+<!-- Navigation -->
+
+<nav>
+
+<a href="#about">About</a>
+
+<a href="#history">History</a>
+
+<a href="#tourism">Tourism</a>
+
+<a href="#culture">Culture</a>
+
+<a href="#gallery">Gallery</a>
+
+<a href="#assamese">অসম</a>
+
+</nav>
+
+<!-- About -->
+
+<section id="about">
+
+<h2>About Assam</h2>
+
+<div class="content">
+
+<p>
+Assam is a beautiful state in Northeast India famous for tea gardens,
+Kaziranga National Park, the mighty Brahmaputra River and rich Assamese culture.
+</p>
+
+<br>
+
+<p>
+The state is known worldwide for its wildlife, traditions,
+silk, music and historical Ahom heritage.
+</p>
+
+</div>
+
+</section>
+
+<!-- History -->
+
+<section id="history">
+
+<h2>History of Assam</h2>
+
+<div class="card">
+
+<h3>Ahom Kingdom</h3>
+
+<br>
+
+<p>
+The Ahom Kingdom was established in 1228 by Chaolung Sukaphaa
+and ruled Assam for nearly 600 years.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Ancient Assam</h3>
+
+<br>
+
+<p>
+Ancient Assam was known as Kamarupa and became a center of
+culture, trade and spirituality in Northeast India.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>UNESCO Heritage</h3>
+
+<br>
+
+<p>
+Kaziranga National Park and Charaideo Moidams are famous
+UNESCO World Heritage Sites of Assam.
+</p>
+
+</div>
+
+</section>
+
+<!-- Tourism -->
+
+<section id="tourism">
+
+<h2>Tourism in Assam</h2>
+
+<div class="card">
+
+<h3>Kaziranga National Park 🦏</h3>
+
+<br>
+
+<p>
+Kaziranga is world famous for the one-horned rhinoceros,
+wildlife safaris and beautiful grasslands.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Majuli Island 🌊</h3>
+
+<br>
+
+<p>
+Majuli is the world's largest river island and is famous
+for Assamese culture and satras.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Sivasagar 🏛️</h3>
+
+<br>
+
+<p>
+Sivasagar is the historical heart of Assam with Rang Ghar,
+Talatal Ghar and Ahom monuments.
+</p>
+
+</div>
+
+</section>
+
+<!-- Culture -->
+
+<section id="culture">
+
+<h2>Culture of Assam</h2>
+
+<div class="content">
+
+<p>
+Assamese culture is rich with Bihu dance,
+traditional music, silk weaving and delicious food.
+</p>
+
+<br>
+
+<p>
+Muga silk, tea gardens and folk traditions make Assam unique.
+</p>
+
+</div>
+
+</section>
+
+<!-- Gallery -->
+
+<section id="gallery">
+
+<h2>Beautiful Assam</h2>
+
+<div class="gallery">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Kaziranga_National_Park%2C_Assam.jpg">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Tea_garden_in_Assam.jpg">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/22/Rang_Ghar_Sivasagar.jpg">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Majuli_Island.jpg">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/Bihu_dance.jpg">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Brahmaputra_River_Assam.jpg">
+
+</div>
+
+</section>
+
+<!-- Assamese -->
+
+<section id="assamese">
+
+<h2>অসমীয়া অনুভূতি ❤️</h2>
+
+<div class="assamese">
+
+মই অসমক ভাল পাওঁ ❤️<br><br>
+
+অসম কেৱল এখন ৰাজ্য নহয়,<br>
+ই এখন অনুভূতি।<br><br>
+
+ব্ৰহ্মপুত্ৰ, বিহু, চাহ বাগিচা আৰু
+অসমীয়া সংস্কৃতি আমাৰ গৌৰৱ।
+
+</div>
+
+</section>
+
+<footer>
+
+Made with ❤️ for Assam by ALBERT GOHAIN
+
+</footer>
+
+</body>
+</html>
